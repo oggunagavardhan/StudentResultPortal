@@ -1,0 +1,5 @@
+com\example\srms\Repository\UserRepository.class
+com\example\srms\Service\UserService.class
+com\example\srms\Controller\UserController.class
+com\example\srms\SrmsApplication.class
+com\example\srms\Model\UserModel.class

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Home</title>
+    <link rel="stylesheet" th:href="@{/home.css}">
+</head>
+<body>
+<div class="container">
+
+    <div class="heading">
+
+    <h1>Students Result Management System</h1>
+    </div>
+    <h2>Welcome, <span th:text="${student.name}"></span>!</h2>
+
+    <table class="result-table">
+        <tr><th>Subject</th><th>Marks</th></tr>
+        <tr><td>Telugu</td><td th:text="${student.telugu}"></td></tr>
+        <tr><td>Hindi</td><td th:text="${student.hindi}"></td></tr>
+        <tr><td>English</td><td th:text="${student.english}"></td></tr>
+        <tr><td>Maths</td><td th:text="${student.maths}"></td></tr>
+        <tr><td>Science</td><td th:text="${student.science}"></td></tr>
+        <tr><td>Social</td><td th:text="${student.social}"></td></tr>
+        <tr><td>Total</td><td th:text="${student.total}"></td></tr>
+        <tr><td>Percentage</td><td th:text="${student.percentage}"></td></tr>
+        <tr><td>Status</td><td th:text="${student.status}"></td></tr>
+    </table>
+</div>
+</body>
+</html>

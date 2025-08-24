@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Login</title>
+    <link rel="stylesheet" th:href="@{/index.css}">
+</head>
+<body>
+<div class="container">
+    <h2>Student Login</h2>
+
+    <!-- Error message -->
+    <div th:if="${error != null}" class="error">
+        <p th:text="${error}"></p>
+    </div>
+
+    <!-- Send OTP form -->
+    <form th:if="${otpSent == false}" method="post" th:action="@{/sendOtp}" class="form-box">
+        <label>Roll No:</label>
+        <input type="text" name="rollNo" placeholder="Enter Roll Number" required>
+        <button type="submit">Send OTP</button>
+    </form>
+
+    <!-- Verify OTP form -->
+    <form th:if="${otpSent == true}" method="post" th:action="@{/verifyOtp}" class="form-box">
+        <input type="hidden" name="rollNo" th:value="${rollNo}">
+        <label>OTP:</label>
+        <input type="text" name="otp" placeholder="Enter OTP" required>
+        <button type="submit">Verify OTP</button>
+    </form>
+</div>
+</body>
+</html>
